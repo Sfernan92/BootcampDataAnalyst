@@ -432,6 +432,7 @@ df.sort_values(by="Edad", ascending=False)
 
 ```python
 edades = df["Edad"].tolist()
+```
 
 ---
 
