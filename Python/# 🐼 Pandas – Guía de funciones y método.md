@@ -423,6 +423,15 @@ df.sort_values(by="Edad", ascending=False)
 
 - **¿Qué hace?** Selecciona una muestra aleatoria de `n` filas.
 - **¿Para qué se usa?** Para revisar una selección aleatoria de registros o realizar pruebas.
+### 🔹 `.tolist()`
+
+- **¿Qué hace?** Convierte una Serie de Pandas o un array de NumPy en una lista normal de Python (`list`).
+- **¿Para qué se usa?** Para extraer los valores y trabajar con ellos utilizando las operaciones propias de las listas de Python.
+
+**Ejemplo:**
+
+```python
+edades = df["Edad"].tolist()
 
 ---
 
