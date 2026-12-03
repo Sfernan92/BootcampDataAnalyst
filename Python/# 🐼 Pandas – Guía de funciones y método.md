@@ -244,6 +244,38 @@ df[df["Ciudad"].isin(["Madrid", "Málaga"])]
 df[df["Edad"].between(18, 30)]
 ```
 
+### 🔹 `.all()`
+
+- **¿Qué hace?** Devuelve `True` si todos los valores de una serie booleana son `True`. Si encuentra algún `False`, devuelve `False`.
+- **¿Para qué se usa?** Para comprobar si todas las filas cumplen una condición.
+
+**Ejemplo. Comprobar si todas las edades están entre 0 y 120 años**
+
+```python
+edades_validas = df["age"].between(0, 120)
+todas_validas = edades_validas.all()
+
+print(todas_validas)
+```
+
+La comprobación funciona en dos pasos:
+
+1. `.between(0, 120)` devuelve un `True` o un `False` **por cada edad**.
+2. `.all()` reúne esos resultados en **una sola respuesta**.
+
+| Edades | Resultado de `.between(0, 120)` | Resultado de `.all()` |
+|---|---|---|
+| `17`, `34`, `65` | `True`, `True`, `True` | `True` |
+| `17`, `121`, `65` | `True`, `False`, `True` | `False` |
+
+**¿Y si quiero comprobar que todas las personas tienen una edad registrada?**
+
+```python
+df["age"].notna().all()
+```
+
+`.notna()` devuelve `True` para cada edad presente y `False` para cada edad ausente. Por tanto, si falta una sola edad, `.all()` devuelve `False`.
+
 ### 🔹 `.query("condición")`
 
 - **¿Qué hace?** Permite filtrar filas mediante una expresión escrita como texto.
@@ -678,6 +710,7 @@ Funciones para cambiar la organización de las tablas y facilitar su interpretac
 | `df[condición]` | 🔎 Filtrar registros |
 | `.isin()` | 🔍 Buscar valores de una lista |
 | `.between()` | ↔️ Filtrar por intervalos |
+| `.all()` | ✅ Comprobar si todos los valores de una serie booleana son `True` |
 | `.query()` | 🔎 Filtrar mediante expresiones |
 | `.dropna()` | 🧹 Eliminar valores ausentes |
 | `.fillna()` | 🩹 Rellenar valores ausentes |
@@ -685,6 +718,7 @@ Funciones para cambiar la organización de las tablas y facilitar su interpretac
 | `.duplicated()` | 🔍 Detectar duplicados |
 | `.replace()` | 🔄 Sustituir valores |
 | `.astype()` | 🔠 Cambiar tipos de datos |
+| `pd.cut()` | 📊 Agrupar valores numéricos en intervalos |
 | `.rename()` | ✏️ Renombrar columnas |
 | `.assign()` | ➕ Crear columnas |
 | `.apply()` / `.map()` | ⚙️ Aplicar transformaciones |
@@ -705,7 +739,6 @@ Funciones para cambiar la organización de las tablas y facilitar su interpretac
 | `.pivot_table()` | 📊 Crear tablas dinámicas |
 | `pd.crosstab()` | 📊 Crear tablas de contingencia |
 | `.melt()` | 🔄 Pasar de formato ancho a largo |
-| `pd.cut()` | 📊 Agrupar valores numéricos en intervalos |
 
 ---
 
