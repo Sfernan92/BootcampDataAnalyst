@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.env
+*.pyc
+.DS_Store
+Thumbs.db
+# Soluciones docentes se entregan por separado y NO deben publicarse:
+*SOLUCION_DOCENTE.ipynb
