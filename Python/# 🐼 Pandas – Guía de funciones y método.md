@@ -336,6 +336,36 @@ Métodos para modificar columnas, cambiar tipos de datos y reorganizar informaci
 df["Edad"] = df["Edad"].astype(int)
 ```
 
+### 🔹 `pd.cut(...)`
+
+- **¿Qué hace?** Agrupa valores numéricos en intervalos y asigna a cada fila la categoría que le corresponde.
+- **¿Para qué se usa?** Para crear grupos como tramos de edad, rangos de precios o niveles de ingresos.
+
+```python
+df["tramo_edad"] = pd.cut(
+    df["age"],
+    bins=[-0.1, 17, 34, 120],
+    labels=["0-17", "18-34", "35+"]
+)
+```
+
+#### ¿Qué significa cada parte?
+
+- **`df["age"]`** es la columna de origen y contiene las edades exactas.
+- **`bins`** define los límites de los intervalos. Cada pareja de límites consecutivos forma un intervalo, así que **4 límites crean 3 intervalos**.
+- **`labels`** asigna un nombre a cada intervalo, en el mismo orden. Debe haber **una etiqueta por intervalo**.
+- **`df["tramo_edad"]`** es la nueva columna donde se guarda la etiqueta que le corresponde a cada edad.
+
+| Intervalo definido por `bins` | Edades enteras que incluye | Etiqueta de `labels` |
+|---|---|---|
+| Mayor que `-0.1` y menor o igual que `17` | 0 a 17 | `0-17` |
+| Mayor que `17` y menor o igual que `34` | 18 a 34 | `18-34` |
+| Mayor que `34` y menor o igual que `120` | 35 a 120 | `35+` |
+
+Por defecto, `pd.cut()` **excluye el límite izquierdo e incluye el derecho**. Por eso, `17` queda en el primer tramo y `18` en el segundo. El límite `-0.1` permite que `0` entre en el primer tramo.
+
+Las etiquetas son los nombres que se muestran. **Los límites de `bins` deciden qué valores entran en cada grupo**. Por ejemplo, aunque la última etiqueta sea `35+`, una edad de `121` queda fuera y aparece como `NaN`. Si quieres que el último tramo no tenga límite superior, sustituye `120` por `float("inf")`.
+
 ### 🔹 `.rename()`
 
 - **¿Qué hace?** Cambia el nombre de filas o columnas.
@@ -675,6 +705,7 @@ Funciones para cambiar la organización de las tablas y facilitar su interpretac
 | `.pivot_table()` | 📊 Crear tablas dinámicas |
 | `pd.crosstab()` | 📊 Crear tablas de contingencia |
 | `.melt()` | 🔄 Pasar de formato ancho a largo |
+| `pd.cut()` | 📊 Agrupar valores numéricos en intervalos |
 
 ---
 
