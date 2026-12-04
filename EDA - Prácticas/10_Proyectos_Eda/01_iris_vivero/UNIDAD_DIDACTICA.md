@@ -6,7 +6,7 @@
 
 Un vivero quiere describir su catálogo botánico antes de establecer fichas de control de medidas. El archivo registra mediciones de flores de tres especies de iris; no representa ventas ni demanda comercial.
 
-**Pregunta directora:** ¿Qué perfiles descriptivos de longitud y anchura pueden documentarse sin confundir especie con medida?
+**Pregunta directora:** ¿Cuáles son las características físicas más representativas de las flores del catálogo y qué grado de variabilidad presentan sus dimensiones?
 
 **Objetivo competencial:** Distinguir identificadores, una categoría nominal y magnitudes de escala de razón; consolidar medidas de centralidad y sus gráficos.
 
