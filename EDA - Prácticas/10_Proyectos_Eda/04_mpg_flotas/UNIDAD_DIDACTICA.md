@@ -22,9 +22,9 @@ Una empresa de movilidad está revisando un catálogo histórico de modelos de a
 
 ## Checklist de inicio
 
-- [ ] He leído el objetivo de negocio y comprobado que el conjunto corresponde al proyecto.
-- [ ] He consultado la documentación original y anotado el significado de las unidades.
-- [ ] He definido qué representa una fila y qué no se puede inferir de ella.
+- [ x ] He leído el objetivo de negocio y comprobado que el conjunto corresponde al proyecto.
+- [ x ] He consultado la documentación original y anotado el significado de las unidades.
+- [ x ] He definido qué representa una fila y qué no se puede inferir de ella.
 - [ ] Puedo explicar NOIR y distinguir etiquetas de magnitudes.
 - [ ] Voy a documentar vacíos y posibles anomalías antes de corregir nada.
 - [ ] Separaré medidas de centro y dispersión de la interpretación de negocio.
