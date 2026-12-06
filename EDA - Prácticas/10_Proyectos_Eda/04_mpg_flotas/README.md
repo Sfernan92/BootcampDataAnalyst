@@ -99,4 +99,14 @@ Las conclusiones deberán interpretarse dentro de ese alcance.
 
 ## 📌 Estado
 
+<kbd>🟢 En desarrollo y actualización continua</kbd>
+
 🚧 **Trabajo en progreso:** iré completando ambos archivos a medida que avance. Una vez terminado el proyecto, podrás consultarlos como ejemplo de una posible solución y compararlos con tu propio análisis. Puede haber otras formas válidas de resolver el reto.
+
+---
+
+<p align="center">
+  <b>Explorar los datos, comprender los vehículos y descubrir el camino hacia una mayor eficiencia. 🚗📊</b>
+  <br/>
+  <sub>Data Analytics · Python · EDA · Eficiencia de combustible</sub>
+</p>
