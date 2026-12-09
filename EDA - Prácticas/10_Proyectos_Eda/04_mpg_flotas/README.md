@@ -81,9 +81,9 @@ En esta sección compartiré cómo voy resolviendo el reto, desde la revisión i
 
 ## ▶️ ¿Quieres hacer el proyecto desde cero?
 
-Cuando termine el proyecto, añadiré una carpeta con las **plantillas sin resolver**: el notebook preparado para empezar, el informe vacío y las listas de comprobación sin marcar. Así podrás practicar desde cero sin tener que limpiar mis archivos.
+Cuando quieras realizar el proyecto por tu cuenta, encontrarás todos los **archivos necesarios en la carpeta `HAZLO TÚ`**. Allí tendrás las plantillas sin resolver: el notebook preparado para empezar, el informe vacío y las listas de comprobación sin marcar.
 
-🚧 **Las plantillas todavía no están disponibles.** Cuando las añada, podrás seguir estos pasos:
+💡 **¡Es tu turno!** Utiliza estos archivos para poner en práctica lo aprendido y completar el proyecto desde cero, sin consultar las soluciones.
 
 1. **Clona o descarga** el repositorio y trabaja en tu propia copia.
 2. Lee [`UNIDAD_DIDACTICA.md`](UNIDAD_DIDACTICA.md) para conocer el reto y sus etapas.
@@ -99,9 +99,9 @@ Las conclusiones deberán interpretarse dentro de ese alcance.
 
 ## 📌 Estado
 
-<kbd>🟢 En desarrollo y actualización continua</kbd>
+<kbd>🟢 Proyecto Completado</kbd>
 
-🚧 **Trabajo en progreso:** iré completando ambos archivos a medida que avance. Una vez terminado el proyecto, podrás consultarlos como ejemplo de una posible solución y compararlos con tu propio análisis. Puede haber otras formas válidas de resolver el reto.
+✅ **Archivos finalizados:** ambos archivos están disponibles para que puedas consultarlos como ejemplo de una posible solución y compararlos con tu propio análisis. Recuerda que puede haber otras formas válidas de resolver el reto.
 
 ---
 
