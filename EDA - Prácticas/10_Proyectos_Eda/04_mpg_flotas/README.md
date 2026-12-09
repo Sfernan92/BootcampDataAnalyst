@@ -7,7 +7,7 @@ Un proyecto de análisis de datos para explorar un catálogo histórico de coche
 <p align="center">
   <img src="https://img.shields.io/badge/Estado-Completado-green" alt="Estado: Completado">
   <img src="https://img.shields.io/badge/An%C3%A1lisis-EDA-orange" alt="Análisis: EDA">
-  <img src="https://img.shields.io/badge/Datos-ggplot2%20mpg-green" alt="Datos: ggplot2 mpg">
+  <img src="https://img.shields.io/badge/Datos-ggplot2%20mpg-blue" alt="Datos: ggplot2 mpg">
 </p>
 
 ## 🎯 ¿De qué trata el proyecto?
