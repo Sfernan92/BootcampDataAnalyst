@@ -5,7 +5,7 @@
 Un proyecto de análisis de datos para explorar un catálogo histórico de coches y comparar su rendimiento de combustible en ciudad y carretera. A través de estadísticas y visualizaciones, estudiaremos las características de los vehículos y comunicaremos conclusiones teniendo en cuenta las limitaciones de los datos.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Estado-En%20desarrollo-green" alt="Estado: Completado">
+  <img src="https://img.shields.io/badge/Estado-Completado-green" alt="Estado: Completado">
   <img src="https://img.shields.io/badge/An%C3%A1lisis-EDA-orange" alt="Análisis: EDA">
   <img src="https://img.shields.io/badge/Datos-ggplot2%20mpg-green" alt="Datos: ggplot2 mpg">
 </p>
