@@ -29,20 +29,24 @@ Este repositorio recoge mi evolución y aprendizaje en el ámbito del análisis 
 
 El contenido está organizado en diferentes carpetas para facilitar la consulta y el seguimiento de las prácticas y proyectos.
 
-| Carpeta / Archivo | Descripción |
-|---|---|
-| 📁 `Python/` | Ejercicios y prácticas para aprender y aplicar los fundamentos de Python. |
-| 📁 `Data_Analyst/` | Material y actividades relacionadas con el análisis de datos. |
-| 📁 `ST2B_practicas_escalas de intervalo/` | Prácticas y ejercicios sobre escalas de medición y conceptos estadísticos aplicados al análisis de datos. |
-| 📁 `Guias/` | Guías y documentación de consulta elaboradas durante el aprendizaje. |
-| 📁 `Pildoras/` | Recursos y contenidos complementarios de formación. |
-| 📁 `Pildora HTML, CSS/` | Material y ejercicios relacionados con HTML y CSS. |
-| 📁 `Git_practicas-main/` | Prácticas de Git y control de versiones. |
-| 📁 `PDF Sesiones de Clases/` | Documentación y materiales de las sesiones formativas. |
-| 📁 `kpi_session_share-main/` | Proyecto relacionado con indicadores clave de rendimiento (KPI). |
-| 📁 `room_scape-main/` | Proyecto práctico de desarrollo. |
-| 📄 `Glosario_Data_Analyst_Arrabal_M0_Roadmap_2026.md` | Glosario y roadmap de referencia del itinerario formativo. |
-| 📄 `Arrabal_Marco_Competencial_Alumnado.pdf` | Marco competencial del programa formativo. |
+| Carpeta/archivo | Contenido |
+| --- | --- |
+| 🐍 [Python](Python/) | Notebooks de fundamentos, ejercicios de Pandas y proyectos de Python. |
+| 📊 [Data_Analyst](Data_Analyst/) | Conjuntos de datos y análisis exploratorio de Unicorn Companies. |
+| 🔍 [EDA - Prácticas](EDA%20-%20Pr%C3%A1cticas/) | Ejercicios de análisis exploratorio, incluido el reto bivariante de Iris y la práctica de Salmonella y escalas NOIR. |
+| 📐 [Estadística](Estad%C3%ADstica/) | Guías de estadística descriptiva y escalas NOIR. |
+| 📈 [Python Gráficos Estadísticos](Python%20Gr%C3%A1ficos%20Estad%C3%ADsticos/) | Notebook de visualización con Matplotlib. |
+| 🧪 [ST2B_practicas_escalas de intervalo](ST2B_practicas_escalas%20de%20intervalo/) | Práctica de escalas de intervalo con datos, documentación y notebooks. |
+| 🗃️ [SQL](SQL/) | Material introductorio y ejercicios de SQL. |
+| 🎯 [kpi_session_share-main](kpi_session_share-main/) | Material de la sesión de KPI y análisis de Goalzone. |
+| 🔀 [Git_practicas-main](Git_practicas-main/) | Guías y ejercicios de Git, incluida la práctica del proyecto de visitas. |
+| 📚 [Guias](Guias/) | Material de consulta sobre Bash y Git. |
+| 📝 [PDF Sesiones de Clases](PDF%20Sesiones%20de%20Clases/) | Apuntes de las sesiones sobre estadística, variables, Git y SQL. |
+| 💡 [Pildoras](Pildoras/) | Material sobre Python, APIs, scraping, formatos de datos, Markdown y LaTeX. |
+| 🌐 [Pildora HTML, CSS](Pildora%20HTML%2C%20CSS/) | Guía, presentaciones y demostración sobre HTML y CSS. |
+| 🧩 [room_scape-main](room_scape-main/) | Material del ejercicio Room Scape. |
+| 📄 [Glosario del itinerario](Glosario_Data_Analyst_Arrabal_M0_Roadmap_2026.md) | Glosario y hoja de ruta del módulo inicial. |
+| 📄 [Marco competencial](Arrabal_Marco_Competencial_Alumnado.pdf) | Competencias del programa formativo. |
 
 *La estructura puede cambiar a medida que se incorporen nuevas prácticas, proyectos y contenidos.*
 
