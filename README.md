@@ -29,7 +29,7 @@ Este repositorio recoge mi evolución y aprendizaje en el ámbito del análisis 
 
 El contenido está organizado en diferentes carpetas para facilitar la consulta y el seguimiento de las prácticas y proyectos.
 
-| Carpeta/archivo | Contenido |
+| Carpeta / archivo | Contenido |
 | --- | --- |
 | 🐍 [Python](Python/) | Notebooks de fundamentos, ejercicios de Pandas y proyectos de Python. |
 | 📊 [Data_Analyst](Data_Analyst/) | Conjuntos de datos y análisis exploratorio de Unicorn Companies. |
@@ -54,14 +54,18 @@ El contenido está organizado en diferentes carpetas para facilitar la consulta 
 
 Durante el aprendizaje estoy trabajando con diferentes tecnologías y herramientas relacionadas con la programación y el análisis de datos.
 
-| Tecnología / Herramienta | Aplicación |
-|---|---|
-| 🐍 Python | Programación y manipulación de datos. |
+| Tecnología / herramienta | Uso en el repositorio |
+| --- | --- |
+| 🐍 Python | Fundamentos de programación y ejercicios de análisis de datos. |
 | 🔢 NumPy | Operaciones numéricas y trabajo con arrays. |
-| 🐼 Pandas | Manipulación, limpieza y análisis de datos. |
-| 📊 Visualización | Exploración y representación gráfica de información. |
-| 🔀 Git & GitHub | Control de versiones y gestión de repositorios. |
-| 🌐 HTML & CSS | Fundamentos de desarrollo web. |
+| 🐼 Pandas | Carga, limpieza, transformación y exploración de datos. |
+| 📊 Matplotlib y Seaborn | Visualización estadística y gráficos de dispersión segmentados por categoría. |
+| 📓 Jupyter Notebook | Desarrollo y documentación de ejercicios y análisis exploratorios. |
+| 🗃️ SQL y SQLite | Consultas y exploración de una base de datos de tienda. |
+| 🖥️ DBeaver | Exploración de tablas y ejecución de consultas SQL. |
+| 🔀 Git y GitHub | Control de versiones y publicación de prácticas y proyectos. |
+| ⌨️ Bash | Prácticas de terminal y navegación por el sistema de archivos. |
+| 🌐 HTML y CSS | Fundamentos de desarrollo web en la píldora formativa. |
 
 ## 📚 Aprendizaje y evolución
 
@@ -84,3 +88,4 @@ El repositorio se irá ampliando conforme avance el bootcamp, incorporando nuevo
   <br/>
   <sub>Data Analytics · Python · Aprendizaje continuo</sub>
 </p>
+
